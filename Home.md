@@ -33,3 +33,6 @@ Jimu 立志于使开发微服务变得简单容易，目前已提供以下的特
   jose-jwt 实现 JWT 授权 
 * __系统日志__  
   支持 log4net、NLog 记录系统日志
+
+# 3. How Jimu
+[搭建微服务](https://github.com/grissomlau/jimu/wiki/搭建微服务)
