@@ -1,3 +1,7 @@
+### 简绍 
+1. [What is Jimu?](https://github.com/grissomlau/jimu/wiki#1-what-is-jimu)
+2. [Why Jimu?](https://github.com/grissomlau/jimu/wiki#2-why-jimu)
+3. [How Jimu?](https://github.com/grissomlau/jimu/wiki#3-how-jimu)
 ### 教程文档
 1. [搭建微服务](https://github.com/grissomlau/jimu/wiki/搭建微服务)
 2. [会员授权微服务](https://github.com/grissomlau/jimu/wiki/会员授权微服务)
